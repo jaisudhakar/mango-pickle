@@ -1,0 +1,5 @@
+production/raw/
+production/.work/
+production/qc/
+__pycache__/
+.DS_Store
